@@ -1,0 +1,11 @@
+[
+  "ack",
+  "close",
+  "down",
+  "fetch",
+  "inspect",
+  "read",
+  "response",
+  "restart",
+  "setup"
+]

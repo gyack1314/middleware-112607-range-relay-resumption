@@ -1,0 +1,14 @@
+{"at":0,"kind":"setup","record":{"buffer":8}}
+{"at":1,"kind":"read","record":{"reader":"r","object":"s","ver":"v1","start":0,"end":6}}
+{"at":2,"kind":"fetch","record":{"id":"x","source":"a","object":"s","ver":"v1","start":0,"end":3}}
+{"at":3,"kind":"response","record":{"id":"x","ver":"v1","result":"partial","total":6,"start":0,"end":3,"text":"abc"}}
+{"at":4,"kind":"ack","record":{"reader":"r","through":3}}
+{"at":5,"kind":"down","record":{"source":"a"}}
+{"at":6,"kind":"fetch","record":{"id":"y","source":"b","object":"s","ver":"v1","start":3,"end":6}}
+{"at":7,"kind":"response","record":{"id":"y","ver":"v2","result":"partial","total":6,"start":3,"end":6,"text":"XYZ"}}
+{"at":8,"kind":"restart","record":{}}
+{"at":9,"kind":"read","record":{"reader":"r","object":"s","ver":"v1","start":0,"end":6,"from_ack":3}}
+{"at":10,"kind":"fetch","record":{"id":"z","source":"c","object":"s","ver":"v1","start":3,"end":6}}
+{"at":11,"kind":"response","record":{"id":"z","ver":"v1","result":"partial","total":6,"start":3,"end":6,"text":"def"}}
+{"at":12,"kind":"ack","record":{"reader":"r","through":6}}
+{"at":13,"kind":"inspect","record":{"reader":"r"}}

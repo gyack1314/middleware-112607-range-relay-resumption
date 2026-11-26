@@ -1,0 +1,12 @@
+{"at":0,"kind":"setup","record":{"buffer":6}}
+{"at":1,"kind":"read","record":{"reader":"one","object":"s","ver":"v1","start":0,"end":4}}
+{"at":1,"kind":"read","record":{"reader":"two","object":"s","ver":"v1","start":2,"end":6}}
+{"at":2,"kind":"fetch","record":{"id":"x","source":"a","object":"s","ver":"v1","start":0,"end":4}}
+{"at":3,"kind":"response","record":{"id":"x","ver":"v1","result":"partial","total":6,"start":0,"end":4,"text":"abcd"}}
+{"at":4,"kind":"ack","record":{"reader":"one","through":4}}
+{"at":5,"kind":"close","record":{"reader":"one"}}
+{"at":6,"kind":"inspect","record":{}}
+{"at":7,"kind":"fetch","record":{"id":"y","source":"a","object":"s","ver":"v1","start":4,"end":6}}
+{"at":8,"kind":"response","record":{"id":"y","ver":"v1","result":"full","total":6,"text":"abcdef"}}
+{"at":9,"kind":"ack","record":{"reader":"two","through":6}}
+{"at":10,"kind":"inspect","record":{}}
